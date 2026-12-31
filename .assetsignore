@@ -1,0 +1,9 @@
+# Keep the repository flat, but publish only the public web app.
+# Worker source, deployment config and data/model source files are never served.
+/index.js
+/wrangler.jsonc
+/.assetsignore
+/0001_init.sql
+/train_model.py
+/requirements-ml.txt
+/README-FA.txt
