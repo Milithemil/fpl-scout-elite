@@ -14,7 +14,7 @@
     {
       "binding": "DB",
       "database_name": "fpl-scout-elite-db",
-      "database_id": "5e9c33a5-92e3-4d42-8ba2-bdb235e0c2ed"
+      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID"
     }
   ],
   "triggers": {
