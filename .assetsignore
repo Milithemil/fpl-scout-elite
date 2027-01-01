@@ -10,3 +10,5 @@ package.json
 historical_data/
 .github/
 .git/
+node_modules/
+.wrangler/
