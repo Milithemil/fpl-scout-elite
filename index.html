@@ -1,57 +1,36 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#08131c">
-<meta name="description" content="اسکات الیت؛ مرکز تحلیل داده فانتزی پرمیرلیگ">
-<link rel="manifest" href="/manifest.json">
-<link rel="icon" href="/icon.svg">
-<title>اسکات الیت | تحلیل FPL</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#07151e"><meta name="description" content="اسکات الیت؛ تحلیل و پیش‌بینی فانتزی پرمیرلیگ">
+<link rel="manifest" href="/manifest.json"><link rel="icon" href="/icon.svg"><title>اسکات الیت</title>
 <style>
-:root{--bg:#08131c;--panel:#10212d;--panel2:#142a38;--line:#244252;--text:#edf5f5;--muted:#91a9b4;--mint:#65e4bd;--gold:#edc879;--red:#ff818a}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -12%,#19433e 0,transparent 38%),var(--bg);color:var(--text);font:14px/1.85 Tahoma,Arial,sans-serif}
-header{padding:18px 16px 12px;max-width:1020px;margin:auto}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(140deg,var(--mint),#b5f5dc);color:#082019;font-size:21px;font-weight:bold}
-h1{font-size:20px;margin:0}header p{font-size:11px;color:var(--muted);margin:0}
-main{max-width:1020px;margin:auto;padding:0 12px 88px}
-.topline{display:flex;gap:8px;align-items:center;justify-content:space-between;margin:10px 0}.status{font-size:11px;color:var(--muted)}
-.tabs{display:flex;gap:7px;overflow-x:auto;padding:8px 0 12px;position:sticky;top:0;z-index:5;background:#08131cf2;scrollbar-width:none}.tabs button{flex:0 0 auto}
-button,input,select{font:inherit;color:var(--text);background:#122938;border:1px solid var(--line);border-radius:11px;padding:10px 12px}
-button{cursor:pointer}button.primary,.tabs button.active{background:var(--mint);color:#072018;border-color:var(--mint);font-weight:bold}button:disabled{opacity:.55;cursor:wait}
-input{min-width:0;width:100%}select{max-width:100%}
-.panel{background:linear-gradient(145deg,#132938,#0e1d29);border:1px solid var(--line);border-radius:17px;padding:15px;margin:11px 0}
-h2{font-size:17px;margin:0 0 10px;color:var(--mint)}h3{font-size:14px;margin:14px 0 7px}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.metric{padding:11px;background:var(--panel2);border:1px solid var(--line);border-radius:13px}.metric span{display:block;color:var(--muted);font-size:11px}.metric strong{font-size:22px;color:var(--mint)}
-.row{display:flex;gap:8px;align-items:end;flex-wrap:wrap}.field{flex:1;min-width:115px}.field label{display:block;color:var(--muted);font-size:11px;margin:0 0 4px}
-.muted{color:var(--muted);font-size:12px}.notice{border-right:3px solid var(--gold);padding:8px 10px;background:#3a321d55;border-radius:8px;color:#e3d4a9;font-size:12px}
-.tablewrap{overflow:auto;max-height:62vh;border:1px solid var(--line);border-radius:11px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:12px}th,td{text-align:right;padding:9px 10px;border-bottom:1px solid #203947}th{position:sticky;top:0;background:#1a3545;color:#d4e5e7}tr:hover td{background:#183140}
-.pill{display:inline-block;padding:2px 8px;border-radius:20px;border:1px solid var(--line);font-size:10px;color:var(--muted)}
-.actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}progress{width:100%;height:7px;accent-color:var(--mint)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:9px}.player{padding:12px;background:var(--panel2);border:1px solid var(--line);border-radius:12px}
-.bar{height:6px;border-radius:8px;background:#294352;overflow:hidden;margin-top:6px}.bar i{display:block;height:100%;background:var(--mint)}
-.empty{padding:24px;text-align:center;color:var(--muted)}footer{font-size:10px;color:var(--muted);padding:14px 4px}
-.bottom{position:fixed;bottom:0;left:0;right:0;padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:#0b1a25ed;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:10px}
-@media(min-width:650px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}header{padding-top:25px}main{padding-left:20px;padding-right:20px}}
-</style>
-</head>
+:root{--bg:#07151e;--card:#102631;--card2:#163440;--line:#294955;--txt:#edf6f5;--muted:#9bb2b8;--mint:#66e5bf;--gold:#edc879;--red:#ff818a;--blue:#8cc9ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 75% -10%,#1a4a43 0,transparent 37%),var(--bg);color:var(--txt);font:14px/1.8 Tahoma,Arial,sans-serif}
+header,main{max-width:1100px;margin:auto}header{padding:18px 15px 8px}.brand{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:var(--mint);color:#08231d;display:grid;place-items:center;font-size:23px;font-weight:bold}h1{font-size:21px;margin:0}header small{color:var(--muted)}
+main{padding:0 12px 80px}.top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:8px 0}.pill{border:1px solid var(--line);border-radius:20px;padding:2px 9px;color:var(--muted);font-size:11px}
+nav{display:flex;gap:7px;overflow:auto;position:sticky;top:0;background:#07151ef2;padding:9px 0;z-index:5;scrollbar-width:none}button,input,select{font:inherit;color:var(--txt);background:#122d39;border:1px solid var(--line);border-radius:11px;padding:10px 12px}button{cursor:pointer;white-space:nowrap}button.active,button.primary{background:var(--mint);color:#06241b;border-color:var(--mint);font-weight:bold}
+.panel{background:linear-gradient(145deg,#122c38,#0d202b);border:1px solid var(--line);border-radius:16px;padding:14px;margin:11px 0}h2{font-size:17px;color:var(--mint);margin:0 0 8px}h3{font-size:14px;margin:12px 0 7px}.muted{color:var(--muted);font-size:12px}.row{display:flex;gap:8px;align-items:end;flex-wrap:wrap}.field{flex:1;min-width:120px}.field label{display:block;color:var(--muted);font-size:11px;margin-bottom:4px}select,input{width:100%}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.metric{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:9px}.metric span{display:block;color:var(--muted);font-size:11px}.metric strong{display:block;color:var(--mint);font-size:19px}
+.tablewrap{overflow:auto;max-height:68vh;border:1px solid var(--line);border-radius:11px}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:12px}th,td{text-align:right;padding:8px 10px;border-bottom:1px solid #203c48}th{position:sticky;top:0;background:#1a3a47;color:#d7e9e9;cursor:pointer}tr:hover td{background:#183744}.notice{border-right:3px solid var(--gold);padding:8px 10px;background:#42351b55;border-radius:8px;color:#ead8aa;font-size:12px}.good{color:var(--mint)}.bad{color:var(--red)}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:9px}.bar{height:6px;border-radius:8px;background:#2b4853;overflow:hidden}.bar i{display:block;height:100%;background:var(--mint)}.small{font-size:10px;color:var(--muted)}footer{font-size:10px;color:var(--muted);padding:12px 3px}.bottom{position:fixed;bottom:0;left:0;right:0;text-align:center;padding:8px;background:#0b1c25ed;border-top:1px solid var(--line);color:var(--muted);font-size:10px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}header{padding-top:25px}main{padding:0 20px 80px}}
+</style></head>
 <body>
-<header><div class="brand"><div class="logo">S</div><div><h1>اسکات الیت</h1><p>مرکز تحلیل داده و تصمیم‌سازی فانتزی پرمیرلیگ</p></div></div></header>
+<header><div class="brand"><div class="logo">S</div><div><h1>اسکات الیت</h1><small>FPL Intelligence · مالکیت و پیش‌بینی</small></div></div></header>
 <main>
-<div class="topline"><span class="pill">نسخه آزمایشی · فارسی</span><span id="status" class="status">در حال اتصال…</span></div>
+<div class="top"><span id="season" class="pill">در حال دریافت اطلاعات…</span><span id="status" class="muted">اتصال…</span></div>
 <section class="panel">
  <div class="row">
-  <div class="field"><label>هفته تحلیل</label><select id="gw"></select></div>
-  <div class="field"><label>تعداد مدیران برتر</label><select id="sample"><option>100</option><option>250</option><option>500</option><option>750</option><option>1000</option><option>1200</option></select></div>
-  <div class="field"><label>شناسه تیم من</label><input id="teamId" inputmode="numeric" placeholder="مثلاً 123456"></div>
+  <div class="field"><label>تعداد مدیران برتر</label><select id="sample"><option value="100">۱۰۰ نفر</option><option value="250">۲۵۰ نفر</option><option value="500">۵۰۰ نفر</option><option value="1000">۱۰۰۰ نفر</option></select></div>
+  <div class="field"><label>شناسه تیم من (اختیاری)</label><input id="entry" inputmode="numeric" placeholder="شناسه FPL"></div>
+  <button id="refresh" class="primary">به‌روزرسانی</button>
  </div>
- <div class="actions"><button class="primary" id="refresh">به‌روزرسانی داده‌ها</button><button id="analyze">تحلیل ترکیب مدیران</button></div>
- <progress id="progress" max="100" value="0"></progress><div id="task" class="muted">در حال دریافت داده‌های فصل…</div>
+ <div class="muted" id="cycle">هفته جاری و آخرین هفته تمام‌شده به‌صورت خودکار تشخیص داده می‌شوند.</div>
+ <div class="actions"><button id="loadElite">تحلیل مدیران برتر</button></div>
+ <div id="progressText" class="muted"></div><progress id="progress" max="100" value="0" style="width:100%;height:6px;accent-color:#66e5bf"></progress>
 </section>
-<nav class="tabs" id="tabs"></nav>
+<nav id="tabs"><button class="active" data-tab="ownership">مالکیت و مدیران</button><button data-tab="predict">پیش‌بینی هفته بعد</button><button data-tab="myteam">تیم من</button></nav>
 <section id="content"></section>
-<footer>این ابزار مستقل و غیررسمی است. پیش‌بینی‌ها تخمینی‌اند و تضمین امتیاز یا نتیجه نیستند. داده‌های FPL ممکن است تغییر کنند یا موقتاً در دسترس نباشند.</footer>
-</main>
-<div class="bottom">FPL SCOUT ELITE · DATA FIRST, DECISIONS SMARTER</div>
-<script src="/app.js"></script>
-<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});</script>
+<footer>منابع: API عمومی Fantasy Premier League. مالکیت عمومی، درصد رسمی کل کاربران است؛ مالکیت مدیران برتر از ترکیب واقعی نمونه دریافت‌شده محاسبه می‌شود. نمونه مدیران برتر معادل کل مدیران فعال نیست. پیش‌بینی‌ها تخمینی‌اند و تضمین امتیاز نیستند.</footer>
+</main><div class="bottom">SCOUT ELITE · DATA-DRIVEN FPL</div>
+<script src="/app.js"></script><script>if('serviceWorker'in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});</script>
 </body></html>
