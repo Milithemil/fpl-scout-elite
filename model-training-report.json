@@ -1,0 +1,73 @@
+{
+  "summary": "Ridge candidate vs season-to-date points-per-game baseline",
+  "train_rows": 200818,
+  "test_rows": 28088,
+  "train_seasons": [
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25"
+  ],
+  "test_season": "2025-26",
+  "mae": 1.0967,
+  "rmse": 2.0271,
+  "baseline_mae": 1.0712,
+  "accepted": false,
+  "feature_importance": [
+    {
+      "feature": "avg_points_per_gw",
+      "permutation_mae_increase": 0.2686,
+      "coefficient": 0.494467
+    },
+    {
+      "feature": "avg_minutes_per_gw",
+      "permutation_mae_increase": 0.1553,
+      "coefficient": 0.015128
+    },
+    {
+      "feature": "current_price",
+      "permutation_mae_increase": 0.0273,
+      "coefficient": 0.184403
+    },
+    {
+      "feature": "avg_creativity_per_gw",
+      "permutation_mae_increase": 0.0071,
+      "coefficient": 0.00778
+    },
+    {
+      "feature": "avg_threat_per_gw",
+      "permutation_mae_increase": 0.0062,
+      "coefficient": 0.007932
+    },
+    {
+      "feature": "avg_xa_per_gw",
+      "permutation_mae_increase": 0.0043,
+      "coefficient": 0.78893
+    },
+    {
+      "feature": "avg_xg_per_gw",
+      "permutation_mae_increase": 0.0039,
+      "coefficient": 0.468296
+    },
+    {
+      "feature": "next_home",
+      "permutation_mae_increase": 0.0018,
+      "coefficient": 0.167907
+    },
+    {
+      "feature": "avg_bonus_per_gw",
+      "permutation_mae_increase": 0.0013,
+      "coefficient": -0.96936
+    },
+    {
+      "feature": "avg_influence_per_gw",
+      "permutation_mae_increase": -0.0038,
+      "coefficient": -0.003528
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "model_version": "fpl-ridge-cumulative-v1",
+  "trained_at": "2026-12-31",
+  "target": "next_gameweek_total_points",
+  "features": [
+    "avg_points_per_gw",
+    "avg_minutes_per_gw",
+    "avg_bonus_per_gw",
+    "avg_xg_per_gw",
+    "avg_xa_per_gw",
+    "avg_creativity_per_gw",
+    "avg_threat_per_gw",
+    "avg_influence_per_gw",
+    "current_price",
+    "next_home"
+  ],
+  "means": [
+    1.2823487963505191,
+    30.722094708454716,
+    0.09875338069450618,
+    0.01227794215749668,
+    0.007867949111899412,
+    4.634588884141999,
+    4.938147067556971,
+    6.8913456573672995,
+    5.043872063264502,
+    0.4999751018345349
+  ],
+  "scales": [
+    1.533867981985196,
+    31.824827945875146,
+    0.21145051159967823,
+    0.05178459319110698,
+    0.029483505823486664,
+    7.261305394180875,
+    8.587299299547283,
+    8.27437881667045,
+    1.187248006226303,
+    0.49496010813715824
+  ],
+  "coefficients": [
+    0.4944665432610206,
+    0.015127641781164412,
+    -0.9693602069214682,
+    0.4682959598795943,
+    0.7889300561393788,
+    0.007779687941083689,
+    0.007932254473385738,
+    -0.003528247353697915,
+    0.18440320472553418,
+    0.16790710509162438
+  ],
+  "intercept": -0.7683679524665583,
+  "alpha": 25,
+  "train_rows": 200818,
+  "test_rows": 28088,
+  "train_seasons": [
+    "2016-17",
+    "2017-18",
+    "2018-19",
+    "2019-20",
+    "2020-21",
+    "2021-22",
+    "2022-23",
+    "2023-24",
+    "2024-25"
+  ],
+  "test_season": "2025-26",
+  "mae": 1.0967,
+  "rmse": 2.0271,
+  "baseline_mae": 1.0712,
+  "accepted": false,
+  "feature_importance": [
+    {
+      "feature": "avg_points_per_gw",
+      "permutation_mae_increase": 0.2686,
+      "coefficient": 0.494467
+    },
+    {
+      "feature": "avg_minutes_per_gw",
+      "permutation_mae_increase": 0.1553,
+      "coefficient": 0.015128
+    },
+    {
+      "feature": "current_price",
+      "permutation_mae_increase": 0.0273,
+      "coefficient": 0.184403
+    },
+    {
+      "feature": "avg_creativity_per_gw",
+      "permutation_mae_increase": 0.0071,
+      "coefficient": 0.00778
+    },
+    {
+      "feature": "avg_threat_per_gw",
+      "permutation_mae_increase": 0.0062,
+      "coefficient": 0.007932
+    },
+    {
+      "feature": "avg_xa_per_gw",
+      "permutation_mae_increase": 0.0043,
+      "coefficient": 0.78893
+    },
+    {
+      "feature": "avg_xg_per_gw",
+      "permutation_mae_increase": 0.0039,
+      "coefficient": 0.468296
+    },
+    {
+      "feature": "next_home",
+      "permutation_mae_increase": 0.0018,
+      "coefficient": 0.167907
+    },
+    {
+      "feature": "avg_bonus_per_gw",
+      "permutation_mae_increase": 0.0013,
+      "coefficient": -0.96936
+    },
+    {
+      "feature": "avg_influence_per_gw",
+      "permutation_mae_increase": -0.0038,
+      "coefficient": -0.003528
+    }
+  ],
+  "notes": [
+    "Source: Vaastav FPL historical merged_gw.csv.",
+    "Features are cumulative season-to-date averages through previous GW; target next GW total points.",
+    "Early seasons lack xG/xA; missing fields treated as zero.",
+    "Holdout is entire 2025-26 season; no random row split.",
+    "Candidate is not production-approved because it did not beat the baseline."
+  ]
+}
